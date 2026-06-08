@@ -1,0 +1,26 @@
+{
+  "name": "xiaolin609/blog-platform",
+  "description": "Modern blog platform built with ThinkPHP",
+  "type": "project",
+  "require": {
+    "php": ">=7.4",
+    "topthink/framework": "^6.0",
+    "topthink/think-orm": "^2.0",
+    "firebase/php-jwt": "^6.0",
+    "cos-php-sdk-v5/cos-php-sdk-v5": "^2.0"
+  },
+  "require-dev": {
+    "topthink/think-trace": "^1.0",
+    "topthink/think-testing": "^2.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "app\\": "app",
+      "think\\": "think"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true
+  }
+}

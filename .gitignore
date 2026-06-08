@@ -1,0 +1,27 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Composer
+vendor/
+composer.lock
+
+# ThinkPHP
+runtime/
+.env
+.env.local
+
+# Uploads
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Node
+node_modules/
+npm-debug.log
+
+# Environment
+*.log
